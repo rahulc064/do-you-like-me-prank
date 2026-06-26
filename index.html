@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Question</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      text-align:center;
+      margin-top:100px;
+    }
+    #buttons{
+      position:relative;
+      height:200px;
+    }
+    button{
+      padding:10px 20px;
+      font-size:18px;
+      margin:20px;
+      position:absolute;
+    }
+    #yes{
+      left:40%;
+    }
+    #no{
+      left:55%;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Do you like me? ❤️</h1>
+
+<div id="buttons">
+  <button id="yes" onclick="alert('Yay! ❤️')">Yes</button>
+  <button id="no">No</button>
+</div>
+
+<script>
+const no = document.getElementById("no");
+
+no.addEventListener("mouseover", () => {
+  no.style.left = Math.random() * 80 + "%";
+  no.style.top = Math.random() * 150 + "px";
+});
+</script>
+
+</body>
+</html>
